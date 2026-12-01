@@ -12,11 +12,11 @@ Third-year B.E. student in **AI & Data Science** at Smt. Indira Gandhi College o
 
 ## 🛠️ Skills
 
-**Data & ML:** Python, Pandas, NumPy, scikit-learn, Matplotlib/Seaborn \n
-**Databases:** SQL, MySQL, PostgreSQL \n
-**Web & APIs:** FastAPI, Node.js, Express, React \n
-**AI tooling:** CrewAI, Gemini API \n
-**Tools:** Git, GitHub, Jupyter, Google Colab \n
+- **Data & ML:** Python, NumPy, Pandas, scikit-learn, Matplotlib, Seaborn
+- **Databases:** SQL, MySQL, PostgreSQL
+- **Web & APIs:** FastAPI, Node.js, Express, React
+- **AI Tooling:** CrewAI, Gemini API
+- **Tools:** Git, GitHub, Jupyter, Google Colab
 
 
 ## 🛠️ Tech stack
