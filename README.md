@@ -10,6 +10,15 @@ Third-year B.E. student in **AI & Data Science** at Smt. Indira Gandhi College o
 ## 🏆 Highlights
 - Winner, **Hack Better Than Me** (organized by IIIT-Pune and IEEE)
 
+## 🛠️ Skills
+
+**Data & ML:** Python, Pandas, NumPy, scikit-learn, Matplotlib/Seaborn
+**Databases:** SQL, MySQL, PostgreSQL
+**Web & APIs:** FastAPI, Node.js, Express, React
+**AI tooling:** CrewAI, Gemini API
+**Tools:** Git, GitHub, Jupyter, Google Colab
+
+
 ## 🛠️ Tech stack
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white)
@@ -26,3 +35,5 @@ Machine learning, data analysis, soft computing, and building tools that help pe
 ## 📫 Reach me
 - LinkedIn: https://www.linkedin.com/in/tanushk-baranwal/
 - Email: baranwaltanushk@gmail.com
+
+*Open to internships, collaborations, and hackathon teams.*
