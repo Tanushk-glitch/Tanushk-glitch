@@ -8,7 +8,8 @@ Third-year B.E. student in **AI & Data Science** at Smt. Indira Gandhi College o
 - **Telco Customer Churn Prediction** – an ML model reaching 80% test accuracy (F1 of 0.61 on the churn class)
 
 ## 🏆 Highlights
-- Winner, **Hack Better Than Me** (organized by IIIT-Pune and IEEE)
+
+![Winner](https://img.shields.io/badge/🥇_Winner-Hack_Better_Than_Me-gold?style=for-the-badge) ![IIIT Pune](https://img.shields.io/badge/IIIT--Pune-×_IEEE-blue?style=for-the-badge)
 
 ## 🛠️ Skills
 
